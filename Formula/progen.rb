@@ -5,20 +5,20 @@
 class Progen < Formula
   desc "Project Generator CLI"
   homepage "https://github.com/sivaprasadreddy/progen"
-  version "1.1.6"
+  version "1.2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/sivaprasadreddy/progen/releases/download/v1.1.6/progen_darwin_x86_64.tar.gz"
-      sha256 "f7da5ca4195044e555aff489f2194d63a9fb913ffbf58cb30920cc7890f9f0a5"
+      url "https://github.com/sivaprasadreddy/progen/releases/download/v1.2.0/progen_darwin_x86_64.tar.gz"
+      sha256 "7114b384acc232108e955f579681fcc2ebb23d139c1cdfe94ff3cb17dc15b6bc"
 
       define_method(:install) do
         bin.install "progen"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/sivaprasadreddy/progen/releases/download/v1.1.6/progen_darwin_arm64.tar.gz"
-      sha256 "6da9e2320135514f82a67977d82b9b4417d41c03444f9edeeb3bb59e8636c482"
+      url "https://github.com/sivaprasadreddy/progen/releases/download/v1.2.0/progen_darwin_arm64.tar.gz"
+      sha256 "c8a5645076b8c299a1410daea64042e9b9b4a114c9fae2e0bbf25541f4bf1aa2"
 
       define_method(:install) do
         bin.install "progen"
@@ -28,15 +28,15 @@ class Progen < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sivaprasadreddy/progen/releases/download/v1.1.6/progen_linux_x86_64.tar.gz"
-      sha256 "6dc8300ea2fbd0298d9d50df95be26f706e1ca5f2adcbd7300a0468651f304de"
+      url "https://github.com/sivaprasadreddy/progen/releases/download/v1.2.0/progen_linux_x86_64.tar.gz"
+      sha256 "4a6853f0afec0a3d6b8a40cad67cc4fb3e2d81c19090d6787edfb08c83104df5"
       define_method(:install) do
         bin.install "progen"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sivaprasadreddy/progen/releases/download/v1.1.6/progen_linux_arm64.tar.gz"
-      sha256 "0465f4cc068772a4081bab943f39c67c01b022e274b1f0fcbbd3bb7abf1d237d"
+      url "https://github.com/sivaprasadreddy/progen/releases/download/v1.2.0/progen_linux_arm64.tar.gz"
+      sha256 "4c96d1babe8cfd9d8998a0483b8d750541da8e8f6f0743c6aa5be06522182d18"
       define_method(:install) do
         bin.install "progen"
       end
